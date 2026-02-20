@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LeetCode Tracker</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>LeetCode Progress Tracker</h1>
+
+<form method="POST">
+    <input type="text" name="username" placeholder="Enter username">
+    <button type="submit">Search</button>
+</form>
+
+{% if data %}
+<h2>Stats</h2>
+<p>Total Solved: {{ data.totalSolved }}</p>
+<p>Easy: {{ data.easySolved }}</p>
+<p>Medium: {{ data.mediumSolved }}</p>
+<p>Hard: {{ data.hardSolved }}</p>
+{% endif %}
+
+</body>
+</html>
+
+
